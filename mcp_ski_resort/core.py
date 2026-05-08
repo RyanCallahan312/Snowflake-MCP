@@ -306,7 +306,7 @@ def parse_agent_response(response: dict) -> dict:
                         if j.get("sql"):
                             sql_queries.append(j["sql"])
                         if j.get("result_set"):
-                            result_sets.append(j["result_set"])
+                            result_sets.append(j[])
         return {
             "answer": "\n".join(part for part in answer_parts if part),
             "sql_queries": sql_queries,
